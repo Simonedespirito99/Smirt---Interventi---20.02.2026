@@ -1,0 +1,19 @@
+
+{
+  "short_name": "SMIRT",
+  "name": "SMIRT - Gestione Interventi",
+  "description": "Portale tecnico per la compilazione di rapporti di intervento.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#0f1923",
+  "background_color": "#0f1923",
+  "orientation": "portrait"
+}
